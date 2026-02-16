@@ -1,0 +1,71 @@
+#a {
+  background-color: bisque;
+  border-radius: 30px;
+  height: 300px;
+  width: 1300px;
+  margin: 30px;
+}
+#b {
+  margin-top: 0px;
+  padding-top: 50px;
+  margin-left: 50px;
+}
+#c {
+  margin-top: 0px;
+  padding-top: 0px;
+  margin-left: 50px;
+}
+#d {
+  margin-top: 0px;
+  padding-top: 0px;
+  margin-left: 50px;
+  margin-right: 50px;
+}
+#e {
+  background-color: rgb(122, 184, 146);
+  border-radius: 30px;
+  height: 300px;
+  width: 1300px;
+  margin-top: 40px;
+  margin: 30px;
+}
+#f {
+  margin-top: 0px;
+  padding-top: 50px;
+  margin-left: 50px;
+}
+#g {
+  margin-top: 0px;
+  padding-top: 0px;
+  margin-left: 50px;
+}
+#h {
+  margin-top: 0px;
+  padding-top: 0px;
+  margin-left: 50px;
+  margin-right: 50px;
+}
+#a1 {
+  background-color: rgb(125, 170, 204);
+  border-radius: 30px;
+  height: 300px;
+  width: 1300px;
+  margin-top: 40px;
+  margin: 30px;
+}
+#a2 {
+  margin-top: 0px;
+  padding-top: 50px;
+  margin-left: 50px;
+}
+#a3 {
+  margin-top: 0px;
+  padding-top: 0px;
+  margin-left: 50px;
+}
+#a4 {
+  margin-top: 0px;
+  padding-top: 0px;
+  margin-left: 50px;
+  margin-right: 50px;
+}

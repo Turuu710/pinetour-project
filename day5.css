@@ -1,0 +1,64 @@
+body {
+  background: linear-gradient(
+    135deg,
+    rgb(159, 159, 159),
+    rgb(42, 42, 42),
+    rgb(159, 159, 159)
+  );
+  height: 1200px;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.biy {
+  width: 400px;
+  height: 600px;
+  border-radius: 15px;
+  background-color: azure;
+  display: flex;
+  padding: 50px;
+  padding-right: 10px;
+  gap: 15px;
+  flex-direction: column;
+  flex-wrap: wrap;
+  /* padding: 0; */
+}
+.gol > button {
+  height: 80px;
+  width: 80px;
+  display: flex;
+
+  background-color: beige;
+  border-radius: 10px;
+}
+.deed {
+  width: 365px;
+  height: 80px;
+  box-shadow: inset 5px 5px 10px 10px rgb(197, 193, 193);
+  border-radius: 10px;
+}
+
+.a {
+  height: 80px;
+  width: 175px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: beige;
+  border-radius: 10px;
+  flex-wrap: wrap;
+  font-size: 24px;
+}
+.gol {
+  display: flex;
+
+  gap: 15px;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+/* .dood > button {
+  border: none;
+  font-size: 24px;
+  background-color: beige;
+} */

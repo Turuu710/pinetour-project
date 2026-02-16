@@ -1,0 +1,184 @@
+.undsen {
+  height: 100vh;
+  width: 100vw;
+  background-color: rgb(211, 210, 210);
+}
+.hansh {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 30px;
+  background-color: rgb(125, 227, 164);
+  gap: 20px;
+  padding: 5px;
+}
+.mungun-temdegt {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+.deed-heseg {
+  display: flex;
+  align-items: center;
+  height: 160px;
+  width: 100%;
+}
+.logo {
+  display: flex;
+  flex-direction: row;
+  width: 10%;
+}
+.zurag {
+  height: 150px;
+}
+.handah {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 130px;
+  padding-left: 25%;
+  font-size: 24px;
+}
+.aylal {
+  height: 320px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  overflow-x: scroll;
+  scrollbar-width: none;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+}
+.zurag1 {
+  height: 300px;
+  display: flex;
+
+  gap: 12px;
+}
+
+.z1 {
+  border-radius: 24px;
+  border: solid 1px rgb(211, 210, 210);
+  height: 300px;
+  box-shadow: 5px 5px 10px rgb(194, 191, 191);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.z1 > img {
+  height: 250px;
+  border-radius: 20px 20px 0px 0px;
+}
+.z2 {
+  border-radius: 24px;
+  border: solid 1px rgb(211, 210, 210);
+  height: 300px;
+  box-shadow: 5px 5px 10px rgb(194, 191, 191);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.z2 > img {
+  height: 250px;
+  border-radius: 20px 20px 0px 0px;
+}
+.z3 {
+  border-radius: 24px;
+  border: solid 1px rgb(211, 210, 210);
+  height: 300px;
+  box-shadow: 5px 5px 10px rgb(194, 191, 191);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.z3 > img {
+  height: 250px;
+  border-radius: 20px 20px 0px 0px;
+}
+.z4 {
+  border-radius: 24px;
+  border: solid 1px rgb(211, 210, 210);
+  height: 300px;
+  box-shadow: 5px 5px 10px rgb(194, 191, 191);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.z4 > img {
+  height: 250px;
+  border-radius: 20px 20px 0px 0px;
+}
+.z5 {
+  border-radius: 24px;
+  border: solid 1px rgb(211, 210, 210);
+  height: 300px;
+  box-shadow: 5px 5px 10px rgb(194, 191, 191);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.z5 > img {
+  height: 250px;
+  border-radius: 20px 20px 0px 0px;
+}
+.z6 {
+  border-radius: 24px;
+  border: solid 1px rgb(211, 210, 210);
+  height: 300px;
+  box-shadow: 5px 5px 10px rgb(194, 191, 191);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.z6 > img {
+  height: 250px;
+  border-radius: 20px 20px 0px 0px;
+}
+.z7 {
+  border-radius: 24px;
+  border: solid 1px rgb(211, 210, 210);
+  height: 300px;
+  box-shadow: 5px 5px 10px rgb(194, 191, 191);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.z7 > img {
+  height: 250px;
+  border-radius: 20px 20px 0px 0px;
+}
+.z8 {
+  border-radius: 24px;
+  border: solid 1px rgb(211, 210, 210);
+  height: 300px;
+  box-shadow: 5px 5px 10px rgb(194, 191, 191);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.z8 > img {
+  height: 250px;
+  border-radius: 20px 20px 0px 0px;
+}
+.z9 {
+  border-radius: 24px;
+  border: solid 1px rgb(211, 210, 210);
+  height: 300px;
+  box-shadow: 5px 5px 10px rgb(194, 191, 191);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.z9 > img {
+  height: 250px;
+  border-radius: 20px 20px 0px 0px;
+}

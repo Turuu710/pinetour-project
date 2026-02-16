@@ -1,0 +1,66 @@
+.tolgoi {
+  height: 700px;
+  width: 50%;
+  background-color: antiquewhite;
+  display: flex;
+  padding: 50px;
+}
+.main {
+  gap: 20px;
+  display: flex;
+  flex-direction: column;
+  background-color: aquamarine;
+  border-radius: 10px;
+  padding: 50px;
+
+  padding-top: 0px;
+  width: 65%;
+}
+.header {
+  height: 90px;
+  width: 1100px;
+  background-color: blue;
+  border-radius: 10px;
+}
+.sidebar {
+  width: 35%;
+  background-color: orange;
+  border-radius: 10px;
+  height: 460px;
+}
+.footer {
+  height: 90px;
+  width: 1100px;
+  background-color: blue;
+  border-radius: 10px;
+}
+.gol {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 20px;
+}
+.bagts {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.item {
+  gap: 20px;
+
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+.item div {
+  background-color: rgb(25, 119, 88);
+  width: 21%;
+  height: 100px;
+  border-radius: 10px;
+  display: flex;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 20px;
+}

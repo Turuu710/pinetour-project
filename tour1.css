@@ -1,0 +1,762 @@
+.gadnah {
+  margin: 0 auto;
+  width: 1440px;
+}
+.head1 {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  text-shadow: #121316 0px 4px 4px;
+}
+.head {
+  width: 1204px;
+  height: 100px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  position: fixed;
+  opacity: 1;
+  z-index: 100;
+  justify-content: space-between;
+}
+.logo {
+  width: 100px;
+  height: 34px;
+}
+.language {
+  height: 40px;
+  width: 40px;
+}
+.golin_heseg {
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+  font-family: "Inter", sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  font-style: bold;
+  color: #ffffff;
+  margin: 0px;
+}
+.hero {
+  width: 100%;
+  height: 773px;
+  background-image: url(./herp.png);
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.hero1 {
+  height: 394px;
+  width: 618px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.pure {
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 80px;
+  color: #e8edf2b8;
+  opacity: 0.72;
+  margin: 0px;
+}
+.hero1 > h1 {
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 250px;
+  color: #fdfdfefa;
+  margin: 0px;
+}
+.on {
+  font-family: "Hanuman", serif;
+  font-style: black;
+  font-weight: 900;
+  color: #ffffffcc;
+  font-size: 60px;
+  margin: 0px;
+}
+.layout {
+  width: 100%;
+  height: 500px;
+  background-image: url(./layout.png);
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+.map {
+  width: 100%;
+  height: 1022px;
+  background-image: url(./map.png);
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+}
+.map1 {
+  width: 100%;
+  height: 902px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.footer {
+  width: 100%;
+  height: 1120px;
+  background-image: url(./footer.png);
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.zurag {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 40px;
+}
+.zurag1 {
+  height: 370px;
+  width: 275.495px;
+  background-position: center;
+  background-size: cover;
+  background-image: url("./tehiin.png");
+  border-radius: 40px;
+  box-shadow:
+    8px 8px 0px 0px#1F72AA75,
+    inset 8px 8px 0px 0px#29728B40;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 1;
+}
+.hover {
+  position: relative;
+}
+.back {
+  height: 370px;
+  width: 275.495px;
+  border-radius: 40px;
+  z-index: 2;
+  background-color: black;
+  position: absolute;
+  opacity: 0;
+  top: 0;
+}
+.back:hover {
+  opacity: 0.4;
+}
+.hhe {
+  z-index: 3;
+}
+.zurag1 div {
+  font-size: 37px;
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: #fdfdfecc;
+  text-shadow: 2px 2px 5px #000000a6;
+}
+
+.zurag2 {
+  height: 370px;
+  width: 275.495px;
+  background-position: center;
+  background-image: url(./sum.png);
+  background-size: cover;
+  border-radius: 40px;
+  box-shadow:
+    8px 8px 0px 0px#1F72AA75,
+    inset 8px 8px 0px 0px#29728B40;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.zurag2 div {
+  font-size: 37px;
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: #fdfdfecc;
+  text-shadow: 2px 2px 5px #000000a6;
+}
+.zurag3 {
+  height: 370px;
+  width: 275.495px;
+  background-image: url(./nuur.png);
+  background-size: cover;
+  background-position: center;
+  border-radius: 40px;
+  box-shadow:
+    8px 8px 0px 0px#1F72AA75,
+    inset 8px 8px 0px 0px#29728B40;
+  font-size: 37px;
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: #fdfdfecc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-shadow: 2px 2px 5px #000000a6;
+}
+
+.zurag4 {
+  height: 370px;
+  width: 275.495px;
+  background-image: url(./horgo.png);
+  background-size: cover;
+  background-position: center;
+  border-radius: 40px;
+  box-shadow:
+    8px 8px 0px 0px#1F72AA75,
+    inset 8px 8px 0px 0px#29728B40;
+  font-size: 37px;
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: #fdfdfecc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-shadow: 2px 2px 5px #000000a6;
+}
+
+.garchig {
+  height: 204px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.garchig h1 {
+  font-family: "Inter", sans-serif;
+  font-size: 42px;
+  font-weight: 600;
+  font-style: semi bold;
+  margin: 0px;
+}
+.garchig p {
+  font-family: "Inter", sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  font-style: medium;
+  padding-top: -20px;
+}
+.bichig1 {
+  height: 640px;
+  width: 1200px;
+}
+
+.map_pin1 {
+  position: absolute;
+  width: 34px;
+  height: 34px;
+  background-size: cover;
+  background-position: center;
+  left: 1047px;
+  top: 185px;
+}
+.map_pin2 {
+  position: absolute;
+  width: 34px;
+  height: 34px;
+  background-size: cover;
+  background-position: center;
+  left: 850px;
+  top: 40px;
+}
+.map_pin3 {
+  position: absolute;
+  width: 34px;
+  height: 34px;
+  background-size: cover;
+  background-position: center;
+  left: 650px;
+  top: 150px;
+}
+.map_pin4 {
+  position: absolute;
+  width: 34px;
+  height: 34px;
+  background-size: cover;
+  background-position: center;
+  left: 700px;
+  top: 200px;
+}
+.bichig {
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  position: relative;
+
+  gap: 20px;
+  height: 640px;
+  width: 513px;
+}
+.a1 {
+  width: 445px;
+  height: 104px;
+  background-color: #eee9d9;
+  border-radius: 120px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding-left: 30px;
+  padding-right: 30px;
+  border: solid 4px transparent;
+}
+.pin_sukh {
+  width: 245.34px;
+  height: 245px;
+  border-radius: 100%;
+  background: linear-gradient(5deg);
+  left: 900px;
+  top: 100px;
+  position: absolute;
+  background-size: cover;
+  background-position: center;
+  display: none;
+}
+.pin_amar {
+  width: 245.34px;
+  height: 245px;
+  border-radius: 100%;
+  background: linear-gradient(5deg);
+  left: 800px;
+  top: 0px;
+  position: absolute;
+  background-size: cover;
+  background-position: center;
+  display: none;
+}
+.pin_horgo {
+  width: 245.34px;
+  height: 245px;
+  border-radius: 100%;
+  background: linear-gradient(5deg);
+  left: 550px;
+  top: 50px;
+  position: absolute;
+  background-size: cover;
+  background-position: center;
+  display: none;
+}
+.pin_terkh {
+  width: 245.34px;
+  height: 245px;
+  border-radius: 100%;
+  background: linear-gradient(5deg);
+  left: 700px;
+  top: 130px;
+  position: absolute;
+  background-size: cover;
+  background-position: center;
+  display: none;
+}
+.pin_khuv {
+  width: 245.34px;
+  height: 245px;
+  border-radius: 100%;
+  background: linear-gradient(5deg);
+  left: 550px;
+  top: -150px;
+  position: absolute;
+  background-size: cover;
+  background-position: center;
+
+  display: none;
+}
+.a1:hover ~ .pin_sukh {
+  display: block;
+}
+.a2:hover ~ .pin_amar {
+  display: block;
+}
+.a3:hover ~ .pin_horgo {
+  display: block;
+}
+.a4:hover ~ .pin_terkh {
+  display: block;
+}
+.a5:hover ~ .pin_khuv {
+  display: block;
+}
+.a1:hover {
+  border: 4px solid white;
+}
+
+.a2 {
+  width: 453px;
+  height: 112px;
+  background-color: #8bb8c1cc;
+  border-radius: 120px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding-left: 30px;
+  padding-right: 30px;
+  border: solid 4px transparent;
+}
+.a2:hover {
+  border: 4px solid white;
+}
+
+.a3 {
+  width: 453px;
+  height: 112px;
+  background-color: #aad8d7cc;
+  border-radius: 120px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding-left: 30px;
+  padding-right: 30px;
+  border: solid 4px transparent;
+}
+.a3:hover {
+  border: 4px solid white;
+}
+
+.a4 {
+  width: 453px;
+  height: 112px;
+  background-color: #8bc0bdcc;
+  border-radius: 120px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding-left: 30px;
+  padding-right: 30px;
+  border: solid 4px transparent;
+}
+.a4:hover {
+  border: 4px solid white;
+}
+
+.a5 {
+  width: 453px;
+  height: 112px;
+  background-color: #97cce0cc;
+  border-radius: 120px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding-left: 30px;
+  padding-right: 30px;
+  border: solid 4px transparent;
+}
+.a5:hover {
+  border: 4px solid white;
+}
+.pin1 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+}
+.pin1 > img {
+  width: 14px;
+  height: 14px;
+}
+.sukh {
+  font-family: "Inter", sans-serif;
+  font-size: 24px;
+  font-weight: 500;
+  font-style: medium;
+}
+.pin {
+  font-family: "Montserrat", sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  font-style: normal;
+  color: #18181b;
+  display: flex;
+}
+.amarbayasgalan h2 {
+  font-family: "Inter", sans-serif;
+  font-size: 24px;
+  font-weight: 500;
+  font-style: medium;
+}
+.amarbayasgalan p {
+  font-family: "Montserrat", sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  font-style: normal;
+  color: #18181b;
+  display: flex;
+  gap: 10px;
+}
+.khorgiin_togoo h2 {
+  font-family: "Inter", sans-serif;
+  font-size: 24px;
+  font-weight: 500;
+  font-style: medium;
+}
+.khorgiin_togoo p {
+  font-family: "Montserrat", sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  font-style: normal;
+  color: #18181b;
+  display: flex;
+  gap: 10px;
+}
+.terkhiin_tsagaan h2 {
+  font-family: "Inter", sans-serif;
+  font-size: 24px;
+  font-weight: 500;
+  font-style: medium;
+}
+.terkhiin_tsagaan p {
+  font-family: "Montserrat", sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  font-style: normal;
+  color: #18181b;
+  display: flex;
+  gap: 10px;
+}
+.khuvsgul h2 {
+  font-family: "Inter", sans-serif;
+  font-size: 24px;
+  font-weight: 500;
+  font-style: medium;
+}
+.khuvsgul p {
+  font-family: "Montserrat", sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  font-style: normal;
+  color: #18181b;
+  display: flex;
+  gap: 10px;
+}
+.day {
+  border-radius: 100%;
+  background-color: #fdfdfecc;
+  font-size: 14px;
+  font-weight: 500;
+  width: 52px;
+  height: 52px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.deed_heseg {
+  height: 85px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: start;
+  gap: 10px;
+  padding: 40px 0px 80px;
+}
+.deed_heseg > h1 {
+  font-family: "Inter", sans-serif;
+  font-size: 42px;
+  font-weight: 600;
+  font-style: bold;
+  margin: 0px;
+}
+.deed_heseg > p {
+  font-family: "Inter", sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  font-style: medium;
+  color: #18181bb2;
+  margin: 0px;
+}
+.une {
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+}
+.bagts1 {
+  width: 336px;
+  height: 447px;
+  border-radius: 40px;
+  background-color: #fafbfc;
+  padding: 32px 24px 48px 24px;
+  margin: 0px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+}
+.bagts1:hover {
+  box-shadow:
+    8px 8px 0px 0px#29728B40,
+    inset 8px 8px 0px 0px#1F72AA75;
+}
+.bagts1:hover .dood1 {
+  background-color: black;
+  color: white;
+}
+.bagts1:hover .dood2 {
+  background-color: black;
+  color: white;
+}
+.bagts1 > h4 {
+  font-family: "Inter", sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  font-style: medium;
+  margin: 0px;
+  margin-top: 16px;
+}
+.deed1 {
+  display: flex;
+  flex-direction: column;
+  margin: 0px;
+}
+
+.deed1 > h1 {
+  margin: 0px;
+  font-family: "Montserrat", sans-serif;
+  font-size: 40px;
+  font-weight: 600px;
+  font-style: bold;
+  color: #303030;
+  margin-bottom: 10px;
+}
+.deed {
+  margin-bottom: 31px;
+  margin-top: 7px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+.bagts_garchig {
+  font-family: "Inter", sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  font-style: medium;
+  color: #121316;
+  margin: 0px;
+  display: flex;
+  align-items: center;
+}
+.zurh {
+  height: 36px;
+  width: 36px;
+}
+.deed1 > p {
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  font-style: medium;
+  color: #919191;
+  margin: 0;
+}
+.dund1 {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.dund {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+.dund > p {
+  margin: 0px;
+}
+.dood1 {
+  width: 336px;
+  height: 48px;
+  border-radius: 40px;
+  background-color: #a4d1e2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* margin-top: 25px; */
+}
+.b {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.b > p {
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  font-style: medium;
+  color: #919191;
+  margin: 0px;
+}
+.b > h5 {
+  margin: 0px;
+  width: 91px;
+  height: 27px;
+  background-color: #6972b5;
+  border-radius: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.dood2 {
+  width: 336px;
+  height: 48px;
+  border-radius: 40px;
+  background-color: #a4d1e2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.dood_heseg {
+  width: 1200px;
+  height: 204px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+.facebook {
+  font-family: "Montserrat", sans-serif;
+  font-size: 18px;
+  font-weight: 700px;
+  font-style: bold;
+  color: #6972b5;
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+.facebook > p {
+  width: 167px;
+  height: 44px;
+  background-color: #fafbfc;
+  border-radius: 22px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.dood_heseg > img {
+  width: 101px;
+  height: 35px;
+}

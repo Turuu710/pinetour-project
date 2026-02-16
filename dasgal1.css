@@ -1,0 +1,116 @@
+#undsen {
+  display: flex;
+  flex-direction: row;
+  height: 1000px;
+  width: 1500px;
+  background-color: rgb(45, 12, 12);
+  gap: 24px;
+}
+* {
+  margin: 0;
+  padding: 0;
+}
+#bosoo1 {
+  height: 500px;
+  width: 150px;
+  background-color: blueviolet;
+  margin: 10px;
+}
+#shar1 {
+  height: 100px;
+  width: 250px;
+  background-color: orange;
+  margin: 10px;
+}
+#shar2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100px;
+  width: 250px;
+  background-color: orange;
+  margin: 10px;
+}
+#shar3 {
+  display: flex;
+  align-items: end;
+  justify-content: end;
+  height: 100px;
+  margin: 10px;
+  width: 250px;
+  background-color: orange;
+}
+#huh {
+  display: flex;
+  align-content: center;
+  justify-content: center;
+  align-items: center;
+  height: 250px;
+  margin: 10px;
+  width: 540px;
+  background-color: rgb(0, 0, 121);
+}
+#tsenher {
+  height: 250px;
+  margin: 10px;
+  width: 230px;
+  background-color: rgb(0, 123, 255);
+}
+#ygaan {
+  height: 100px;
+  margin: 10px;
+  width: 320px;
+  background-color: pink;
+}
+#ygaan2 {
+  height: 100px;
+  margin: 10px;
+  width: 450px;
+  background-color: pink;
+}
+#hundlun {
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+}
+#huh1 {
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+}
+#ygaan1 {
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+}
+#a {
+  height: 30px;
+  width: 50px;
+  background-color: rgb(236, 224, 176);
+}
+
+#a1 {
+  height: 30px;
+  width: 50px;
+  background-color: rgb(236, 224, 176);
+}
+#a2 {
+  height: 30px;
+  width: 50px;
+  background-color: rgb(236, 224, 176);
+}
+.zurag {
+  height: 200px;
+  width: 490px;
+}
+.con {
+  display: flex;
+  width: 100%;
+  height: 500px;
+  gap: 12px;
+}
+.box {
+  width: 100px;
+  height: 100px;
+  border: 1px solid black;
+}
